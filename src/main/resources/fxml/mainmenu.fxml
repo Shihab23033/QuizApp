@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.*?>
+
+<VBox alignment="TOP_CENTER" spacing="30.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.quizapp.controllers.MainMenuController"
+      style="-fx-background-color: linear-gradient(to bottom, #667eea, #764ba2);">
+
+    <padding>
+        <Insets top="40.0" bottom="40.0" left="50.0" right="50.0" />
+    </padding>
+
+    <Label fx:id="welcomeLabel" text="Welcome!" textFill="WHITE">
+        <font>
+            <Font name="System Bold" size="36.0" />
+        </font>
+    </Label>
+
+    <Label text="What would you like to do?" textFill="WHITE">
+        <font>
+            <Font size="20.0" />
+        </font>
+    </Label>
+
+    <VBox alignment="CENTER" spacing="20.0" maxWidth="400">
+        <padding>
+            <Insets top="30.0" />
+        </padding>
+
+        <Button fx:id="takeQuizButton" text="Take Quiz" onAction="#handleTakeQuiz"
+                prefWidth="250" prefHeight="60"
+                style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-size: 20px; -fx-cursor: hand;">
+            <font>
+                <Font size="20.0" />
+            </font>
+        </Button>
+
+        <Button fx:id="historyButton" text="View History" onAction="#handleViewHistory"
+                prefWidth="250" prefHeight="60"
+                style="-fx-background-color: #2196F3; -fx-text-fill: white; -fx-font-size: 20px; -fx-cursor: hand;">
+            <font>
+                <Font size="20.0" />
+            </font>
+        </Button>
+
+        <Button fx:id="logoutButton" text="Logout" onAction="#handleLogout"
+                prefWidth="250" prefHeight="60"
+                style="-fx-background-color: #f44336; -fx-text-fill: white; -fx-font-size: 20px; -fx-cursor: hand;">
+            <font>
+                <Font size="20.0" />
+            </font>
+        </Button>
+
+        <ScrollPane maxHeight="200" prefWidth="400" style="-fx-background-color: transparent;">
+            <TextArea fx:id="historyTextArea" editable="false" wrapText="true"
+                      style="-fx-font-size: 14px; -fx-control-inner-background: white;" />
+        </ScrollPane>
+    </VBox>
+
+</VBox>
